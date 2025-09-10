@@ -1,0 +1,798 @@
+========================
+CODE SNIPPETS
+========================
+TITLE: Quickly configure new registries and install resources
+DESCRIPTION: This example provides a quick setup for adding new registries to your `components.json` file and immediately installing resources from them. It demonstrates how to define a new registry and then use the `shadcn` CLI to fetch components from it.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_5
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@v0": "https://v0.dev/chat/b/{name}",
+    "@acme": "https://registry.acme.com/resources/{name}.json"
+  }
+}
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @acme/button
+```
+
+----------------------------------------
+
+TITLE: Install shadcn/ui Components using npx shadcn add
+DESCRIPTION: This section demonstrates various ways to install shadcn/ui components using the `npx shadcn add` command. Components can be added from specific registries, multiple resources, direct URLs, or local files.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_33
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @v0/dashboard
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @acme/button @lib/utils @ai/prompt
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add https://registry.example.com/button.json
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add ./local-registry/button.json
+```
+
+----------------------------------------
+
+TITLE: Install Custom shadcn-ui Resource via CLI (Bash)
+DESCRIPTION: Shows the CLI command to install a custom shadcn-ui resource. When installed, the CLI automatically resolves and applies overrides defined in its `registryDependencies`, ensuring the custom version is used.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_25
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @my-company/custom-button
+```
+
+----------------------------------------
+
+TITLE: Install resources from configured registries using shadcn CLI
+DESCRIPTION: These commands show how to install resources from previously configured registries using the `npx shadcn@latest add` command. You can install a single resource by its namespace (e.g., `@v0/dashboard`) or multiple resources in one command.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_4
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @v0/dashboard
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @acme/header @lib/auth-utils @ai/chatbot-rules
+```
+
+----------------------------------------
+
+TITLE: Example Secure Custom Registry Setup in components.json (JSON)
+DESCRIPTION: This snippet provides an example of a `components.json` configuration for a custom registry, showcasing how to define a URL and include custom headers like `Authorization` and `X-Registry-Version`. This setup demonstrates best practices for operators running their own secure registries.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_19
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@company": {
+    "url": "https://registry.company.com/v1/{name}.json",
+    "headers": {
+      "Authorization": "Bearer ${COMPANY_TOKEN}",
+      "X-Registry-Version": "1.0"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Add Multiple Resources with shadcn CLI and Understand Resolution (Bash)
+DESCRIPTION: This snippet demonstrates how to use the `npx shadcn@latest add` command to install multiple resources simultaneously. It also implicitly highlights the CLI's internal resolution process, where the last resolved resource wins in case of file path conflicts during installation.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_22
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @acme/auth @custom/login-form
+```
+
+----------------------------------------
+
+TITLE: Define Resource Resolution Order with registryDependencies (shadcn-ui)
+DESCRIPTION: Explains how `registryDependencies` define the installation order of resources. Resources listed later in the array can potentially override earlier ones if they target the same files, influencing the final installed component.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_28
+
+LANGUAGE: json
+CODE:
+```
+{
+  "name": "dashboard",
+  "registryDependencies": [
+    "@shadcn/card",
+    "@vendor/chart",
+    "@custom/card"
+  ]
+}
+```
+
+----------------------------------------
+
+TITLE: Example components.json Configuration for Custom shadcn/ui Registry
+DESCRIPTION: This JSON snippet illustrates how to configure a custom registry within your `components.json` file, enabling the `npx shadcn` CLI to resolve components from your own domain.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_37
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@your-registry": "https://your-domain.com/r/{name}.json"
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Inspect Registry Item Payload with shadcn CLI (Bash)
+DESCRIPTION: This snippet shows the `npx shadcn@latest view` command, which allows users to inspect the raw JSON payload of a registry item before installation. This command provides transparency, enabling users to review the content they are about to install.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_20
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest view @acme/button
+```
+
+----------------------------------------
+
+TITLE: View shadcn/ui Component Details using npx shadcn view
+DESCRIPTION: Learn how to inspect registry items and component details before installation using the `npx shadcn view` command. This command allows viewing single or multiple resources from registries or directly from a URL.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_34
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest view @acme/button
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest view @v0/dashboard @shadcn/card
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest view https://registry.example.com/button.json
+```
+
+----------------------------------------
+
+TITLE: Configure Registry with Query Parameter Authentication
+DESCRIPTION: Illustrates how to pass authentication credentials as query parameters (`params`) in the registry URL. This example uses environment variables for `api_key`, `client_id`, and `signature` to secure the request.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_15
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@secure": {
+    "url": "https://registry.example.com/{name}.json",
+    "params": {
+      "api_key": "${API_KEY}",
+      "client_id": "${CLIENT_ID}",
+      "signature": "${REQUEST_SIGNATURE}"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Configure Registry with Multiple Authentication Methods
+DESCRIPTION: Example demonstrating how to combine multiple authentication methods for a single registry configuration. This includes a Bearer token, an API key in headers, and additional parameters, catering to complex authentication requirements.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_16
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@enterprise": {
+    "url": "https://api.enterprise.com/v2/registry/{name}",
+    "headers": {
+      "Authorization": "Bearer ${ACCESS_TOKEN}",
+      "X-API-Key": "${API_KEY}",
+      "X-Workspace-Id": "${WORKSPACE_ID}"
+    },
+    "params": {
+      "version": "latest"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Organize registries by stability in components.json
+DESCRIPTION: This example demonstrates how to configure registries based on the stability of resources, such as stable, latest, or experimental versions. This enables developers to easily access resources at different stages of development or release cycles.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_3
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@stable": "https://registry.company.com/stable/{name}.json",
+  "@latest": "https://registry.company.com/beta/{name}.json",
+  "@experimental": "https://registry.company.com/experimental/{name}.json"
+}
+```
+
+----------------------------------------
+
+TITLE: Organize registries by resource type in components.json
+DESCRIPTION: This example illustrates how to structure registries in `components.json` to categorize resources by their type, such as components, hooks, utilities, and AI prompts. Each type points to a distinct CDN URL, facilitating clear separation and management of different asset categories.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_1
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@components": "https://cdn.company.com/components/{name}.json",
+  "@hooks": "https://cdn.company.com/hooks/{name}.json",
+  "@utils": "https://cdn.company.com/utils/{name}.json",
+  "@prompts": "https://cdn.company.com/ai-prompts/{name}.json"
+}
+```
+
+----------------------------------------
+
+TITLE: Define Registry URL with Required {name} Placeholder
+DESCRIPTION: Illustrates the use of the required `{name}` placeholder in a registry URL. This placeholder is automatically replaced with the specific resource name (e.g., 'button', 'auth-utils') when a component is installed.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_8
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@acme": "https://registry.acme.com/{name}.json"
+}
+```
+
+----------------------------------------
+
+TITLE: Set REGISTRY_TOKEN Environment Variable in .env.local
+DESCRIPTION: Provides an example of how to set the `REGISTRY_TOKEN` environment variable in a `.env.local` file. This variable can then be accessed and used within your `components.json` for secure authentication.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_11
+
+LANGUAGE: bash
+CODE:
+```
+REGISTRY_TOKEN=your_secret_token_here
+```
+
+----------------------------------------
+
+TITLE: Configure Registry with Bearer Token (OAuth 2.0) Authentication
+DESCRIPTION: Example of configuring a registry to use OAuth 2.0 Bearer Token authentication. This is achieved by including an `Authorization` header with a `Bearer` prefix followed by an environment variable like `${GITHUB_TOKEN}`.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_12
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@github": {
+    "url": "https://api.github.com/repos/org/registry/contents/{name}.json",
+    "headers": {
+      "Authorization": "Bearer ${GITHUB_TOKEN}"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Configure Secure Registry Access with Environment Variables
+DESCRIPTION: This section illustrates how to securely configure access to private registries by using environment variables for authentication tokens. It includes an example of `components.json` configuration that references an environment variable and a corresponding `.env.local` file for defining the actual token, preventing sensitive data from being committed to version control.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_17
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@private": {
+      "url": "https://api.company.com/registry/{name}.json",
+      "headers": {
+        "Authorization": "Bearer ${PRIVATE_REGISTRY_TOKEN}"
+      }
+    }
+  }
+}
+```
+
+LANGUAGE: bash
+CODE:
+```
+PRIVATE_REGISTRY_TOKEN=actual_token_here
+```
+
+----------------------------------------
+
+TITLE: Define Registry Item Dependencies in registry-item.json (JSON)
+DESCRIPTION: This snippet illustrates how to define `registryDependencies` within a `registry-item.json` file, allowing resources to declare dependencies on other items from various registries. The CLI automatically resolves and installs these declared dependencies.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_21
+
+LANGUAGE: json
+CODE:
+```
+{
+  "name": "dashboard",
+  "type": "registry:block",
+  "registryDependencies": [
+    "@shadcn/card",
+    "@v0/chart",
+    "@acme/data-table",
+    "@lib/data-fetcher",
+    "@ai/analytics-prompt"
+  ]
+}
+```
+
+----------------------------------------
+
+TITLE: Enforce HTTPS for Registry URLs in components.json (JSON)
+DESCRIPTION: This snippet demonstrates the recommended practice of using HTTPS for registry URLs in `components.json` to ensure encrypted transport and credential protection. It contrasts a secure HTTPS configuration with an insecure HTTP example, highlighting the importance of secure connections.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_18
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@secure": "https://registry.example.com/{name}.json",
+    "@insecure": "http://registry.example.com/{name}.json"
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Add shadcn-ui Resources via CLI (Bash)
+DESCRIPTION: Provides the basic CLI command for adding resources from any configured shadcn-ui registry. This command is the primary way to integrate components and apply custom overrides or extensions.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_32
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add
+```
+
+----------------------------------------
+
+TITLE: Dynamic Version Selection for shadcn-ui Resources (JSON)
+DESCRIPTION: Demonstrates how to use environment variables to dynamically select resource versions. This enables flexible version control across different deployment environments (e.g., dev, staging, production) without modifying the configuration file.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_30
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@stable": {
+    "url": "https://registry.company.com/{name}",
+    "params": {
+      "version": "${REGISTRY_VERSION}"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Basic Versioning for shadcn-ui Resources (JSON)
+DESCRIPTION: Shows how to define a basic version parameter for shadcn-ui registry resources. This allows specific versions of components to be requested by appending query parameters to the resource URL.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_29
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@versioned": {
+    "url": "https://registry.example.com/{name}",
+    "params": {
+      "version": "v2"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Search shadcn/ui Registries for Components using npx shadcn search
+DESCRIPTION: This section covers searching for available resources within shadcn/ui registries using the `npx shadcn search` command. It supports searching specific registries, querying results, searching multiple registries, and limiting/offsetting results.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_35
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest search @v0
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest search @acme --query "auth"
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest search @v0 @acme @lib
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest search @v0 --limit 10 --offset 20
+```
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest list @acme
+```
+
+----------------------------------------
+
+TITLE: Define Registry URL with Optional {style} Placeholder
+DESCRIPTION: Demonstrates how to use the optional `{style}` placeholder in a registry URL. This allows serving different versions of the same resource based on the current style configuration, enabling style-specific component variations.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_9
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@themes": "https://registry.example.com/{style}/{name}.json"
+}
+```
+
+----------------------------------------
+
+TITLE: Configure Advanced Shadcn UI Registries with Authentication and Parameters
+DESCRIPTION: Shows how to configure a registry using an object format to include a `url`, `headers` for authentication (e.g., Bearer token, API key), and `params` for additional query parameters. Environment variables like `${REGISTRY_TOKEN}` are used for sensitive data.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_7
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@private": {
+      "url": "https://api.company.com/registry/{name}.json",
+      "headers": {
+        "Authorization": "Bearer ${REGISTRY_TOKEN}",
+        "X-API-Key": "${API_KEY}"
+      },
+      "params": {
+        "version": "latest",
+        "format": "json"
+      }
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Configure Basic Shadcn UI Registries with URL Templates
+DESCRIPTION: Demonstrates how to configure multiple namespaced registries in `components.json` using simple URL template strings. The `{name}` placeholder in the URL is automatically replaced with the resource name when adding components.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_6
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@v0": "https://v0.dev/chat/b/{name}",
+    "@acme": "https://registry.acme.com/resources/{name}.json",
+    "@lib": "https://lib.company.com/utilities/{name}",
+    "@ai": "https://ai-resources.com/r/{name}.json"
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Configure Registry with Basic Authentication
+DESCRIPTION: Shows how to implement Basic Authentication for a registry. This involves providing a Base64-encoded string of credentials (username:password) via an environment variable `${BASE64_CREDENTIALS}` in the `Authorization` header.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_14
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@internal": {
+    "url": "https://registry.company.com/{name}.json",
+    "headers": {
+      "Authorization": "Basic ${BASE64_CREDENTIALS}"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Semantic Versioning for shadcn-ui Resources (JSON)
+DESCRIPTION: Illustrates how to implement semantic versioning with range support and pre-release flags for shadcn-ui registry resources. This allows for more granular control over version resolution, similar to npm's versioning scheme.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_31
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@npm-style": {
+    "url": "https://registry.example.com/{name}",
+    "params": {
+      "semver": "^2.0.0",
+      "prerelease": "${ALLOW_PRERELEASE}"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Define Original Vendor Button Resource (shadcn-ui)
+DESCRIPTION: Defines the structure of a third-party button resource in shadcn-ui's registry, including its files and CSS variables. This serves as the base resource that can later be overridden or extended.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_23
+
+LANGUAGE: json
+CODE:
+```
+{
+  "name": "button",
+  "type": "registry:ui",
+  "files": [
+    {
+      "path": "components/ui/button.tsx",
+      "type": "registry:ui",
+      "content": "// Vendor's button implementation\nexport function Button() { ... }"
+    }
+  ],
+  "cssVars": {
+    "light": {
+      "--button-bg": "blue"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Simulate Unconfigured Registry Error with npx shadcn add
+DESCRIPTION: This snippet demonstrates the command that triggers an 'Unknown registry' error when attempting to add a component from a registry that is not configured in `components.json`.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_36
+
+LANGUAGE: bash
+CODE:
+```
+npx shadcn@latest add @non-existent/component
+```
+
+----------------------------------------
+
+TITLE: Configure Registry with API Key in Headers Authentication
+DESCRIPTION: Demonstrates how to authenticate a registry by sending an API key in a custom header, such as `X-API-Key`. The API key is securely provided via an environment variable like `${API_KEY}`.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_13
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@private": {
+    "url": "https://api.company.com/registry/{name}",
+    "headers": {
+      "X-API-Key": "${API_KEY}"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Extend Third-Party Resource Without Replacing (shadcn-ui)
+DESCRIPTION: Demonstrates how to extend an existing third-party resource by adding new files and functionality, rather than completely replacing it. This pattern uses `registryDependencies` to include the original component and then adds custom extensions.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_26
+
+LANGUAGE: json
+CODE:
+```
+{
+  "name": "extended-table",
+  "registryDependencies": ["@vendor/table"],
+  "files": [
+    {
+      "path": "components/ui/table-extended.tsx",
+      "content": "import { Table } from '@vendor/table'\n// Add your extensions\nexport function ExtendedTable() { ... }"
+    }
+  ]
+}
+```
+
+----------------------------------------
+
+TITLE: Configure multiple custom registries in components.json
+DESCRIPTION: This JSON configuration demonstrates how to define multiple custom resource registries within `components.json`. It allows specifying URLs for public or private registries, including support for authentication headers using environment variables, enabling organization by type, team, or visibility.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_0
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@acme-ui": "https://registry.acme.com/ui/{name}.json",
+    "@acme-docs": "https://registry.acme.com/docs/{name}.json",
+    "@acme-ai": "https://registry.acme.com/ai/{name}.json",
+    "@acme-themes": "https://registry.acme.com/themes/{name}.json",
+    "@acme-internal": {
+      "url": "https://internal.acme.com/registry/{name}.json",
+      "headers": {
+        "Authorization": "Bearer ${INTERNAL_TOKEN}"
+      }
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Partially Override Multi-File Resource (shadcn-ui)
+DESCRIPTION: Illustrates how to selectively override specific files within a multi-file third-party resource. This allows for targeted customization of a component's parts without affecting other files or the overall component structure.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_27
+
+LANGUAGE: json
+CODE:
+```
+{
+  "name": "custom-auth",
+  "registryDependencies": [
+    "@vendor/auth"
+  ],
+  "files": [
+    {
+      "path": "lib/auth-server.ts",
+      "type": "registry:lib",
+      "content": "// Your custom auth server"
+    }
+  ]
+}
+```
+
+----------------------------------------
+
+TITLE: Define Custom Override for Vendor Button (shadcn-ui)
+DESCRIPTION: Illustrates how to create a custom resource that overrides specific properties, like CSS variables, of an existing third-party button resource. It uses `registryDependencies` to import the original and then applies custom values.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_24
+
+LANGUAGE: json
+CODE:
+```
+{
+  "name": "custom-button",
+  "type": "registry:ui",
+  "registryDependencies": [
+    "@vendor/button"
+  ],
+  "cssVars": {
+    "light": {
+      "--button-bg": "purple"
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Regex Pattern for shadcn/ui Namespace Parser
+DESCRIPTION: This regular expression defines the pattern used by the shadcn/ui CLI to parse and validate namespace formatting and extract component names from registry paths like `@namespace/component`.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_38
+
+LANGUAGE: regex
+CODE:
+```
+/^(@[a-zA-Z0-9](?:[a-zA-Z0-9-_]*[a-zA-Z0-9])?)\/(.+)$/
+```
+
+----------------------------------------
+
+TITLE: Configure Registry with Environment Variable for Authentication
+DESCRIPTION: Shows how to use an environment variable like `${REGISTRY_TOKEN}` within the `headers` of a registry configuration in `components.json`. This method securely injects credentials from your environment into the registry request.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_10
+
+LANGUAGE: json
+CODE:
+```
+{
+  "registries": {
+    "@private": {
+      "url": "https://api.company.com/registry/{name}.json",
+      "headers": {
+        "Authorization": "Bearer ${REGISTRY_TOKEN}"
+      }
+    }
+  }
+}
+```
+
+----------------------------------------
+
+TITLE: Organize registries by team or department in components.json
+DESCRIPTION: This configuration snippet shows how to define separate registries for different organizational teams or departments (e.g., design, engineering, marketing). This approach allows each team to manage and distribute their specific resources independently.
+
+SOURCE: https://github.com/shadcn-ui/ui/blob/main/apps/v4/content/docs/registry/namespace.mdx#_snippet_2
+
+LANGUAGE: json
+CODE:
+```
+{
+  "@design": "https://design.company.com/registry/{name}.json",
+  "@engineering": "https://eng.company.com/registry/{name}.json",
+  "@marketing": "https://marketing.company.com/registry/{name}.json"
+}
+```

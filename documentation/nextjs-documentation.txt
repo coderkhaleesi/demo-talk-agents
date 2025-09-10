@@ -1,0 +1,1146 @@
+========================
+CODE SNIPPETS
+========================
+TITLE: Install Umbraco Headless Blog Sample Data
+DESCRIPTION: Command to install the `Umbraco.Sample.Headless.Blog` NuGet package. This package provides pre-built sample data for the blog example, simplifying the setup process by eliminating the need for manual data creation.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-umbraco/README.md#_snippet_3
+
+LANGUAGE: bash
+CODE:
+```
+dotnet add package Umbraco.Sample.Headless.Blog
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Development Server
+DESCRIPTION: Commands to install project dependencies and start the Next.js development server for the Ghost CMS example, allowing you to view the blog locally.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-ghost/README.md#_snippet_1
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js app with next-seo example using create-next-app
+DESCRIPTION: This snippet provides commands to quickly set up a new Next.js project pre-configured with the `next-seo` example. It leverages `create-next-app` and shows usage with `npx` (npm), `yarn create`, and `pnpm create`. These commands initialize the project directory, install necessary dependencies, and provide a ready-to-use setup for exploring `next-seo` functionalities within a Next.js application.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-next-seo/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-next-seo next-seo-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-next-seo next-seo-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-next-seo next-seo-app
+```
+
+----------------------------------------
+
+TITLE: Install dependencies and run Next.js development server
+DESCRIPTION: After configuring the Webiny project and setting up environment variables, these commands install the necessary Node.js dependencies and then start the Next.js development server, allowing local development and testing.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-webiny/README.md#_snippet_1
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+```
+
+LANGUAGE: bash
+CODE:
+```
+npm run dev
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js Enterspeed Blog Example
+DESCRIPTION: These commands initialize a new Next.js application pre-configured with the Enterspeed CMS example. They use `create-next-app` to set up the project structure and dependencies, allowing users to quickly get started with a static blog powered by Enterspeed. Choose your preferred package manager: npm, Yarn, or pnpm.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-enterspeed/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example cms-enterspeed enterspeed-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example cms-enterspeed enterspeed-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app -- --example cms-enterspeed enterspeed-app
+```
+
+----------------------------------------
+
+TITLE: Run Umbraco CMS Locally
+DESCRIPTION: Command to start the Umbraco CMS application locally. Upon the first run, this command will initiate the installation wizard, guiding the user through the initial setup of the Umbraco instance.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-umbraco/README.md#_snippet_5
+
+LANGUAGE: bash
+CODE:
+```
+dotnet run
+```
+
+----------------------------------------
+
+TITLE: Start Next.js Development Server
+DESCRIPTION: This snippet shows how to initiate the development server for a Next.js application. It provides commands for `npm`, `yarn`, `pnpm`, and `bun` to run the `dev` script, which typically starts the application on `http://localhost:3000`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/packages/create-next-app/templates/app-empty/js/README-template.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Development Server with MongoDB
+DESCRIPTION: Install project dependencies and start the Next.js development server. The application will be accessible locally at `http://localhost:3000`. Ensure your `MONGODB_URI` is correctly set in `.env.local` for database connectivity.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-mongodb/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm install
+pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js Radix UI Example with create-next-app
+DESCRIPTION: These commands initialize a new Next.js application named `radix-ui-app` using the `radix-ui` example. They leverage `create-next-app` to quickly set up the project structure and dependencies. This allows developers to get started with a pre-configured Radix UI setup using their preferred package manager.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/radix-ui/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example radix-ui radix-ui-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example radix-ui radix-ui-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example radix-ui radix-ui-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js App with MQTT.js Example using npm, Yarn, or pnpm
+DESCRIPTION: This snippet shows how to initialize a new Next.js project based on the `with-mqtt-js` example. It provides commands for `npx`, `yarn create`, and `pnpm create` to quickly set up the application. This is the first step to get the MQTT client example running locally.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-mqtt-js/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-mqtt-js with-mqtt-js-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-mqtt-js with-mqtt-js-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-mqtt-js with-mqtt-js-app
+```
+
+----------------------------------------
+
+TITLE: Run Next.js development server for Sitefinity CMS blog
+DESCRIPTION: These commands install project dependencies and then start the Next.js development server. This allows you to view and test the statically generated blog locally, typically accessible at `http://localhost:3000`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-sitefinity/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Install Dependencies and Start Stencil Development Server
+DESCRIPTION: Installs all necessary project dependencies using npm, which are defined in the `package.json` file. After installation, it starts the local development server, enabling live reloading and testing of the component during development.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-stencil/packages/test-component/readme.md#_snippet_1
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm start
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js api.video example application
+DESCRIPTION: Commands to initialize a new Next.js project using `create-next-app` with the `with-apivideo` example. This sets up the basic project structure, allowing users to quickly get started with the application.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-apivideo/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-apivideo with-apivideo-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-apivideo with-apivideo-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-apivideo with-apivideo-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js app with Joi example using create-next-app
+DESCRIPTION: This command initializes a new Next.js application named `with-joi-app` using the `with-joi` example. It leverages `create-next-app` to quickly set up the project structure and dependencies, allowing users to get started with the Joi validation example.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-joi/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-joi with-joi-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-joi with-joi-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-joi with-joi-app
+```
+
+----------------------------------------
+
+TITLE: Install dependencies and run Next.js locally
+DESCRIPTION: This snippet provides the necessary shell commands to install project dependencies using npm and then start the Next.js development server, which will be accessible at `localhost:3000`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-formspree/README.md#_snippet_0
+
+LANGUAGE: shell
+CODE:
+```
+npm install
+
+npm run dev
+```
+
+----------------------------------------
+
+TITLE: Quickstart: Initialize Next.js Project with Vitest Example
+DESCRIPTION: Use `create-next-app` to quickly set up a new Next.js project pre-configured with Vitest. This command leverages the official `with-vitest` example to provide a ready-to-use testing environment.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/docs/01-app/02-guides/testing/vitest.mdx#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app@latest --example with-vitest with-vitest-app
+```
+
+----------------------------------------
+
+TITLE: Install Dependencies and Run Next.js Development Server (npm/yarn)
+DESCRIPTION: These commands install project dependencies and start the Next.js development server. Users can choose between 'npm' or 'yarn' to get the application running locally on 'http://localhost:3000' for development and testing.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-enterspeed/README.md#_snippet_7
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+
+# or
+
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Install dependencies and run Next.js development server
+DESCRIPTION: These commands install the project's required dependencies and then start the Next.js development server. The application will be accessible locally, typically at `http://localhost:3000`. Users can choose their preferred package manager: `npm`, `yarn`, or `pnpm`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-mongodb-mongoose/README.md#_snippet_3
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm install
+pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Install Dependencies and Run Next.js Development Server
+DESCRIPTION: This snippet provides the necessary bash commands to prepare and run a Next.js application in development mode. It includes installing project dependencies using npm and then starting the development server, which enables live reloading and debugging during development.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-agilitycms/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+```
+
+LANGUAGE: bash
+CODE:
+```
+npm run dev
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js Project with urql Example
+DESCRIPTION: This snippet demonstrates how to quickly initialize a Next.js application pre-configured with `urql` using the `create-next-app` utility. It provides commands for `npx` (npm), `yarn`, and `pnpm`, allowing users to bootstrap the `with-urql` example project. The commands create a new directory named `with-urql-app` containing the setup.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-urql/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-urql with-urql-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-urql with-urql-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-urql with-urql-app
+```
+
+----------------------------------------
+
+TITLE: Start Blog Next.js Application in Development
+DESCRIPTION: Navigate to the `blog` directory, install its dependencies, and start the development server for the blog-specific Next.js application.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-zones/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+cd blog
+npm install && npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+cd blog
+yarn && yarn dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+cd blog
+pnpm install && pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Run Next.js development server
+DESCRIPTION: Commands to install all necessary project dependencies and then start the Next.js development server. This allows you to run and test the blog application locally in a development environment, with options for both npm and yarn.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-builder-io/README.md#_snippet_3
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Install Dependencies and Start Next.js Development Server
+DESCRIPTION: Commands to install project dependencies and start the local development server using `npm`, `yarn`, or `pnpm`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-stripe-typescript/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn
+yarn dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm install
+pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Initialize Next.js Project with Turbopack Example
+DESCRIPTION: This snippet demonstrates how to bootstrap a new Next.js application pre-configured with the Turbopack example using `create-next-app`. It provides commands for npm, Yarn, and pnpm, allowing users to quickly set up a development environment.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-turbopack/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-turbopack with-turbopack-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-turbopack with-turbopack-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-turbopack with-turbopack-app
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Development Server with npm or Yarn
+DESCRIPTION: This snippet provides commands to install dependencies and start the Next.js development server. It shows both `npm` and `yarn` commands, allowing developers to choose their preferred package manager to get the application running locally.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-contentful/README.md#_snippet_3
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Create Next.js App with Neo4j Example
+DESCRIPTION: Commands to bootstrap a new Next.js project using the `with-neo4j` example template. This allows for quick setup with pre-configured Neo4j integration, supporting npm, Yarn, and pnpm package managers.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-neo4j/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-neo4j with-neo4j-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-neo4j with-neo4j-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-neo4j with-neo4j-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js app with sitemap example
+DESCRIPTION: Instructions on how to initialize a new Next.js project using `create-next-app` with the `with-sitemap` example. This covers commands for npm, Yarn, and pnpm to quickly set up the project.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-sitemap/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-sitemap with-sitemap-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-sitemap with-sitemap-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-sitemap with-sitemap-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js with react-toolbox using create-next-app
+DESCRIPTION: Instructions on how to initialize a new Next.js project using the `with-react-toolbox` example. These commands utilize `create-next-app` with different package managers (npm, Yarn, pnpm) to quickly set up the project structure and dependencies. This is the primary method for starting development with the provided example.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-react-toolbox/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-react-toolbox with-react-toolbox-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-react-toolbox with-react-toolbox-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-react-toolbox with-react-toolbox-app
+```
+
+----------------------------------------
+
+TITLE: Initialize Next.js Blog Starter Project
+DESCRIPTION: These commands demonstrate how to bootstrap the Next.js blog starter example using `create-next-app` with different package managers. Execute one of these commands in your terminal to create a new project directory pre-configured with the blog starter's files and dependencies.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/blog-starter/README.md#_snippet_0
+
+LANGUAGE: Bash
+CODE:
+```
+npx create-next-app --example blog-starter blog-starter-app
+```
+
+LANGUAGE: Bash
+CODE:
+```
+yarn create next-app --example blog-starter blog-starter-app
+```
+
+LANGUAGE: Bash
+CODE:
+```
+pnpm create next-app --example blog-starter blog-starter-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js TakeShape Blog Example
+DESCRIPTION: These commands demonstrate how to quickly set up a new Next.js project pre-configured with the TakeShape CMS example. They utilize `create-next-app` with different package managers (npm, Yarn, pnpm) to clone and initialize the project, providing a ready-to-use starting point for development.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-takeshape/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example cms-takeshape cms-takeshape-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example cms-takeshape cms-takeshape-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example cms-takeshape cms-takeshape-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js Sitefinity CMS example
+DESCRIPTION: These commands demonstrate how to initialize a new Next.js project using the `create-next-app` utility, specifically bootstrapping it with the `cms-sitefinity` example. It provides options for `npx` (npm), `yarn`, and `pnpm`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-sitefinity/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example cms-sitefinity cms-sitefinity-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example cms-sitefinity cms-sitefinity-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example cms-sitefinity cms-sitefinity-app
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Blog Locally with Yarn
+DESCRIPTION: These commands install project dependencies and start the development server for a Next.js blog, making it accessible at `http://localhost:3000`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-webiny/README.md#_snippet_2
+
+LANGUAGE: Shell
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Initialize Next.js Blog Example Project
+DESCRIPTION: These commands demonstrate how to bootstrap a new Next.js project using the 'blog' example template. You can choose your preferred package manager (npm, Yarn, or pnpm) to create a new directory named 'my-blog' pre-configured with the starter kit.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/blog/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example blog my-blog
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example blog my-blog
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example blog my-blog
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Application in Development Mode
+DESCRIPTION: This section provides the commands required to install project dependencies and start the Next.js development server. It supports both npm and yarn package managers, allowing developers to quickly get the application running locally for testing and development.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-datocms/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+
+# or
+
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Run Next.js application in development mode
+DESCRIPTION: Commands to install project dependencies and start the Next.js development server for the Nhost example, compatible with npm, Yarn, and pnpm.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-nhost-auth-realtime-graphql/README.md#_snippet_1
+
+LANGUAGE: Bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: Bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+LANGUAGE: Bash
+CODE:
+```
+pnpm install
+pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Quickstart: Create Next.js App with Jest Example
+DESCRIPTION: Use `create-next-app` with the `with-jest` example to quickly set up a new Next.js project pre-configured with Jest.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/docs/01-app/02-guides/testing/jest.mdx#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app@latest --example with-jest with-jest-app
+```
+
+----------------------------------------
+
+TITLE: Initialize Next.js Project with Realm-Web Example
+DESCRIPTION: These commands show how to bootstrap a new Next.js application using the `create-next-app` utility, specifically leveraging the `with-realm-web` example. Choose the command corresponding to your preferred package manager (npm, Yarn, or pnpm) to quickly set up the project structure.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-realm-web/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-realm-web with-realm-web-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-realm-web with-realm-web-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-realm-web with-realm-web-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js MongoDB Example App
+DESCRIPTION: Initialize a new Next.js project using the `with-mongodb` example template. This command creates a new directory and sets up the basic project structure, allowing you to choose between `npx`, `yarn`, or `pnpm` for execution.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-mongodb/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-mongodb with-mongodb-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-mongodb with-mongodb-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-mongodb with-mongodb-app
+```
+
+----------------------------------------
+
+TITLE: Start Home Next.js Application in Development
+DESCRIPTION: Navigate to the `home` directory, install its dependencies, and start the development server for the main Next.js application.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-zones/README.md#_snippet_1
+
+LANGUAGE: bash
+CODE:
+```
+cd home
+npm install && npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+cd home
+yarn && yarn dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+cd home
+pnpm install && pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Initialize Next.js Project with Hello World Example
+DESCRIPTION: These commands demonstrate how to bootstrap a new Next.js application named 'hello-world-app' using the 'hello-world' example. You can choose your preferred package manager: npm (via npx), Yarn, or pnpm.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/hello-world/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example hello-world hello-world-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example hello-world hello-world-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example hello-world hello-world-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js project with graphql-react example
+DESCRIPTION: These commands demonstrate how to quickly initialize a new Next.js application pre-configured with the `with-graphql-react` example. You can choose your preferred package manager: `npx` (npm), `yarn`, or `pnpm`.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-graphql-react/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-graphql-react with-graphql-react-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-graphql-react with-graphql-react-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-graphql-react with-graphql-react-app
+```
+
+----------------------------------------
+
+TITLE: Install dependencies and run Next.js in development mode
+DESCRIPTION: Install all required Node.js dependencies for the Next.js project and then start the development server. The application will be accessible locally, typically at `http://localhost:3000`, allowing for live development and testing.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-elasticsearch/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Application in Development Mode
+DESCRIPTION: Commands to install dependencies and start the Next.js development server, allowing the application to be accessed locally. Includes options for both npm and Yarn.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-cosmic/README.md#_snippet_3
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js Algolia React InstantSearch Example Project
+DESCRIPTION: These commands demonstrate how to initialize a new Next.js application pre-configured with the Algolia React InstantSearch example. You can choose your preferred package manager: npm, Yarn, pnpm, or Bun. This sets up the project structure and dependencies required to run the example.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-algolia-react-instantsearch/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-algolia-react-instantsearch with-algolia-react-instantsearch-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-algolia-react-instantsearch with-algolia-react-instantsearch-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-algolia-react-instantsearch with-algolia-react-instantsearch-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+bunx create-next-app --example with-algolia-react-instantsearch with-algolia-react-instantsearch-app
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js Axiom Example Project
+DESCRIPTION: Instructions to initialize a new Next.js project pre-configured with Axiom using `create-next-app`. These commands create a new directory named `with-axiom-app` and set up the necessary files based on the `with-axiom` example from the Next.js repository.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-axiom/README.md#_snippet_0
+
+LANGUAGE: Bash
+CODE:
+```
+npx create-next-app --example with-axiom with-axiom-app
+```
+
+LANGUAGE: Bash
+CODE:
+```
+yarn create next-app --example with-axiom with-axiom-app
+```
+
+LANGUAGE: Bash
+CODE:
+```
+pnpm create next-app --example with-axiom with-axiom-app
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Application in Development Mode
+DESCRIPTION: Instructions for installing project dependencies and starting the Next.js development server. This allows you to run the application locally and see changes in real-time.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/cms-takeshape/README.md#_snippet_2
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+----------------------------------------
+
+TITLE: Run Next.js development server
+DESCRIPTION: Provides commands to install project dependencies and start the Next.js development server. This allows developers to run and test the application locally, typically accessible at `http://localhost:3000`, facilitating rapid development and debugging.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-userbase/README.md#_snippet_3
+
+LANGUAGE: bash
+CODE:
+```
+npm install
+npm run dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn install
+yarn dev
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm install
+pnpm dev
+```
+
+----------------------------------------
+
+TITLE: Bootstrap Next.js project with next-page-transitions example
+DESCRIPTION: These commands demonstrate how to quickly initialize a new Next.js application pre-configured with the `next-page-transitions` example. They utilize `create-next-app` with different package managers (npx, Yarn, pnpm) to set up the project, including the necessary dependencies and example pages.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-next-page-transitions/README.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npx create-next-app --example with-next-page-transitions with-next-page-transitions-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+yarn create next-app --example with-next-page-transitions with-next-page-transitions-app
+```
+
+LANGUAGE: bash
+CODE:
+```
+pnpm create next-app --example with-next-page-transitions with-next-page-transitions-app
+```
+
+----------------------------------------
+
+TITLE: Set Up and Run Next.js and Tigris Locally
+DESCRIPTION: Instructions for setting up and running the Next.js and Tigris todo application on a local development environment. This includes installing the Tigris CLI, cloning the repository, installing Node.js dependencies, starting the Tigris local development server, and running the Next.js application.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/examples/with-tigris/README.md#_snippet_0
+
+LANGUAGE: Shell
+CODE:
+```
+brew install tigrisdata/tigris/tigris-cli
+```
+
+LANGUAGE: Shell
+CODE:
+```
+git clone https://github.com/tigrisdata/tigris-vercel-starter
+```
+
+LANGUAGE: Shell
+CODE:
+```
+cd tigris-vercel-starter
+npm install
+```
+
+LANGUAGE: Shell
+CODE:
+```
+tigris dev start
+```
+
+LANGUAGE: Shell
+CODE:
+```
+npm run dev
+```
+
+----------------------------------------
+
+TITLE: Run Next.js Development Server
+DESCRIPTION: Instructions to start the Next.js development server using various package managers (npm, yarn, pnpm, bun). The server typically runs on `http://localhost:3000` and auto-updates on file changes.
+
+SOURCE: https://github.com/vercel/next.js/blob/canary/packages/create-next-app/templates/app/js/README-template.md#_snippet_0
+
+LANGUAGE: bash
+CODE:
+```
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```

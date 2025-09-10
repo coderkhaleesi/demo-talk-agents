@@ -1,0 +1,120 @@
+# ADK Agent Development - Dos and Don'ts
+
+## Based on Implementation Experience: ML Tutor Backend
+
+### ❌ DON'T: Overengineer with Custom Models and Tools
+
+**What I Did Wrong:**
+- Created complex Pydantic models (ChatMessage, TutorSession, MathProblem, etc.)
+- Built custom math tools with NumPy/SciPy calculations
+- Wrote extensive mathematical computation functions
+- Created FastAPI wrapper around ADK agents
+
+**Why It Was Wrong:**
+- ADK agents handle logic through the LLM - no need for custom models
+- Mathematical computations should be delegated to the AI, not hardcoded
+- ADK has built-in server capabilities, no need for FastAPI
+- Overthinking the architecture when ADK provides simpler patterns
+
+### ✅ DO: Use ADK's Built-in Orchestration
+
+**Correct Approach:**
+- Use LlmAgent as root orchestrator with clear instructions
+- Let specialist agents handle domain-specific logic through AI reasoning
+- Use AgentTool to connect agents together
+- Leverage ADK's native web interface (`adk web`) and CLI (`adk run`)
+
+### ❌ DON'T: Create Custom Routing Logic
+
+**What I Did Wrong:**
+- Wrote keyword-based routing functions
+- Created complex TopicRouterAgent with custom _run_async_impl
+- Built manual agent selection logic
+
+**Why It Was Wrong:**
+- ADK agents are intelligent - they can route themselves through instructions
+- Custom routing adds complexity without benefit
+- The root LlmAgent can decide which tools/sub-agents to use
+
+### ✅ DO: Use Clear Instructions and Let AI Route
+
+**Correct Approach:**
+- Write detailed instructions telling the root agent when to use specialists
+- Use AgentTool to make specialist agents available as tools
+- Let the LLM decide which agent to call based on context
+
+### ❌ DON'T: Assume You Need Complex Project Structure
+
+**What I Did Wrong:**
+- Created multiple directories (models/, tools/, api/)
+- Built separate FastAPI application layer
+- Overcomplicated the file structure
+
+**Why It Was Wrong:**
+- ADK samples show simple structure: agents/ directory with root_agent.py
+- No need for separate API layer - ADK provides this
+- Simple is better for ADK-based projects
+
+### ✅ DO: Follow ADK Sample Patterns
+
+**Correct Approach:**
+- Study existing ADK samples for patterns
+- Use simple structure: agents/ directory with specialist agents
+- Create root_agent.py that imports and orchestrates sub-agents
+- Export root_agent in __init__.py
+
+### ❌ DON'T: Reinvent Session and State Management
+
+**What I Did Wrong:**
+- Built custom session management with FastAPI
+- Created complex state handling logic
+- Tried to manage conversation flow manually
+
+**Why It Was Wrong:**
+- ADK has built-in session management and state handling
+- ADK agents automatically maintain conversation context
+- No need to manually track sessions or states
+
+### ✅ DO: Trust ADK's Built-in Capabilities
+
+**Correct Approach:**
+- Use output_key for simple state management between agents
+- Let ADK handle session persistence automatically
+- Focus on agent instructions rather than infrastructure
+
+### ❌ DON'T: Create Deployment Complexity
+
+**What I Did Wrong:**
+- Initially planned FastAPI deployment
+- Thought about Docker containers and production setup
+- Overcomplicated the local development story
+
+**Why It Was Wrong:**
+- Project requirement was "local only"
+- ADK provides simple local development with `adk web`
+- No deployment needed for local-first applications
+
+### ✅ DO: Keep It Local and Simple
+
+**Correct Approach:**
+- Use `adk web` for browser-based testing
+- Use `adk run` for command-line interaction
+- Focus on agent logic, not deployment infrastructure
+
+## Key Learning: RTFM (Read The F*cking Manual)
+
+### What I Should Have Done First:
+1. **Study ADK samples** - Look at existing agent patterns
+2. **Check ADK documentation** - Understand built-in capabilities
+3. **Start simple** - One root agent calling sub-agents
+4. **Test early** - Use `adk web` to verify approach
+
+### The ADK Way:
+- **Agent-first thinking**: Everything is an agent with instructions
+- **Tool composition**: Use AgentTool to connect agents
+- **LLM delegation**: Let AI handle routing and logic decisions
+- **Simple structure**: Follow established patterns from samples
+
+## Summary
+
+ADK is designed to make agent development simple. The biggest mistake is overthinking and trying to build custom infrastructure when ADK already provides what you need. Trust the framework, study the samples, and let the AI handle the complexity.
